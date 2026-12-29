@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url="https://iptv-org.github.io/epg/guides/tr.xml,https://iptv-org.github.io/epg/guides/de.xml"
 #EXTINF:-1 tvg-id="CNNTurk.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/CNN_T%C3%BCrk_logo.svg/960px-CNN_T%C3%BCrk_logo.svg.png" group-title="★ Favoriler",CNN Turk (Otomatik kalite)
-https://live.duhnet.tv//S2/HLS_LIVE/cnnturknp/playlist.m3u8?&live=true&app=com.cnnturk&st=z060aLhc4eLyL9W1imDchA&e=1798466403
+https://live.duhnet.tv//S2/HLS_LIVE/cnnturknp/playlist.m3u8?&live=true&app=com.cnnturk&st=nyw7KE2ZByJj2sczTbAxdA&e=1798551438
 #EXTINF:-1 tvg-id="CNNTurk.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/CNN_T%C3%BCrk_logo.svg/960px-CNN_T%C3%BCrk_logo.svg.png" group-title="★ Favoriler",CNN Turk (1080p)
 http://85.117.61.84/cnnturk/index.m3u8
 #EXTINF:-1 tvg-id="TRT1.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/TRT_1_logo_%282021-%29.svg/960px-TRT_1_logo_%282021-%29.svg.png" group-title="★ Favoriler",TRT 1 (1440p)
@@ -12,7 +12,7 @@ https://tvnet-live.lg.mncdn.com/tvnet-live/tvnet/playlist.m3u8
 #EXTINF:-1 tvg-id="AgroTV.tr" tvg-logo="https://i.imgur.com/ls9NLa4.png" group-title="TR · Belgesel",Agro TV (1080p)
 https://agro.fatihdemirsoy.com:8181/memfs/master.m3u8
 #EXTINF:-1 tvg-id="AgroTV.tr" tvg-logo="https://i.imgur.com/ls9NLa4.png" group-title="TR · Belgesel",Agro TV (720p)
-https://agro.fatihdemirsoy.com:8181/memfs/0876d372-27fb-4ed1-b07d-203141c92770_output_0.m3u8?session=hYjWTPTSp6WAD7rPC5GNfH
+https://agro.fatihdemirsoy.com:8181/memfs/0876d372-27fb-4ed1-b07d-203141c92770_output_0.m3u8?session=QDnCiinKUfvPCn3acynxbz
 #EXTINF:-1 tvg-id="CiftciTV.tr" tvg-logo="https://i.imgur.com/CLzP4vL.png" group-title="TR · Belgesel",Ciftci TV (720p)
 https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/playlist.m3u8
 #EXTINF:-1 tvg-id="GZT.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/GZT_logo.svg/960px-GZT_logo.svg.png" group-title="TR · Belgesel",GZT (1080p)
@@ -32,8 +32,6 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
 https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8
 #EXTINF:-1 tvg-id="TRTCocuk.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/TRT_%C3%87ocuk_logo_%282021%29.svg/960px-TRT_%C3%87ocuk_logo_%282021%29.svg.png" group-title="TR · Cocuk",TRT Cocuk (1440p)
 https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="TRTCocuk.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/TRT_%C3%87ocuk_logo_%282021%29.svg/960px-TRT_%C3%87ocuk_logo_%282021%29.svg.png" group-title="TR · Cocuk",TRT Cocuk (720p)
-https://tv-trtcocuk.medya.trt.com.tr/master_720.m3u8
 #EXTINF:-1 tvg-id="TRTDiyanetCocuk.tr" tvg-logo="https://i.imgur.com/8PmXz9t.png" group-title="TR · Cocuk",TRT Diyanet Cocuk (1440p)
 https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRTDiyanetCocuk.tr" tvg-logo="https://i.imgur.com/8PmXz9t.png" group-title="TR · Cocuk",TRT Diyanet Cocuk (720p)
@@ -91,7 +89,7 @@ https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist.m3u8
 #EXTINF:-1 tvg-id="KanalD.tr" tvg-logo="https://i.imgur.com/9o1atM6.png" group-title="TR · Dizi / Film / Yarisma",Kanal D (1080p)
 https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
 #EXTINF:-1 tvg-id="KanalDDrama.tr" tvg-logo="https://i.imgur.com/WIeZMKT.png" group-title="TR · Dizi / Film / Yarisma",Kanal D Drama (1080p)
-http://190.93.224.42/KANAL-D-DRAMA/index.m3u8
+http://38.250.174.39:8199/play/a03r/index.m3u8
 #EXTINF:-1 tvg-id="SabanTV.tr" tvg-logo="https://www.sabantv.net/images/genel/logo_20260607_151024_1962.png" group-title="TR · Dizi / Film / Yarisma",Saban TV (720p)
 #EXTVLCOPT:http-referrer=https://www.sabantv.net/
 https://radyotelekomtv.com/player/m3u8/f602c115ad39b05b388785cd07bb0027/f602c115ad39b05b388785cd07bb0027.m3u8
@@ -152,7 +150,7 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_720p.m3u8
 #EXTINF:-1 tvg-id="ASTV.tr" tvg-logo="https://asset.artidijitalmedya.com/image/188x188/channels/v1/logo_13.png" group-title="TR · Haber",AS TV (900p)
 https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8
 #EXTINF:-1 tvg-id="CNNTurk.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/CNN_T%C3%BCrk_logo.svg/960px-CNN_T%C3%BCrk_logo.svg.png" group-title="TR · Haber",CNN Turk (Otomatik kalite)
-https://live.duhnet.tv//S2/HLS_LIVE/cnnturknp/playlist.m3u8?&live=true&app=com.cnnturk&st=z060aLhc4eLyL9W1imDchA&e=1798466403
+https://live.duhnet.tv//S2/HLS_LIVE/cnnturknp/playlist.m3u8?&live=true&app=com.cnnturk&st=nyw7KE2ZByJj2sczTbAxdA&e=1798551438
 #EXTINF:-1 tvg-id="CNNTurk.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/CNN_T%C3%BCrk_logo.svg/960px-CNN_T%C3%BCrk_logo.svg.png" group-title="TR · Haber",CNN Turk (1080p)
 http://85.117.61.84/cnnturk/index.m3u8
 #EXTINF:-1 tvg-id="FlashHaberTV.tr" tvg-logo="" group-title="TR · Haber",Flash Haber TV (1080p)
@@ -177,8 +175,6 @@ https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/playlist.m3u8
 https://dogus.daioncdn.net/ntv/ntv.m3u8?app=ntv_web
 #EXTINF:-1 tvg-id="SozcuTV.tr" tvg-logo="https://i.imgur.com/BxpdvsG.png" group-title="TR · Haber",Sozcu TV (1080p)
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/szchd.m3u8
-#EXTINF:-1 tvg-id="Tele1.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/4/43/Tele1_logosu.png" group-title="TR · Haber",Tele 1 (1080p)
-https://tele1-live.ercdn.net/tele1/tele1.m3u8
 #EXTINF:-1 tvg-id="TGRTHaber.tr" tvg-logo="https://i.imgur.com/PrxwKDw.png" group-title="TR · Haber",TGRT Haber (720p)
 https://canli.tgrthaber.com/tgrt.m3u8
 #EXTINF:-1 tvg-id="TurkHaberTV.tr" tvg-logo="https://i.imgur.com/2AcRKdL.png" group-title="TR · Haber",TurkHaber TV (1080p)
@@ -267,8 +263,6 @@ https://tv-trtavaz.medya.trt.com.tr/master_720.m3u8
 https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRTCocuk.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/TRT_%C3%87ocuk_logo_%282021%29.svg/960px-TRT_%C3%87ocuk_logo_%282021%29.svg.png" group-title="TR · TRT",TRT Cocuk (1440p)
 https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="TRTCocuk.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/TRT_%C3%87ocuk_logo_%282021%29.svg/960px-TRT_%C3%87ocuk_logo_%282021%29.svg.png" group-title="TR · TRT",TRT Cocuk (720p)
-https://tv-trtcocuk.medya.trt.com.tr/master_720.m3u8
 #EXTINF:-1 tvg-id="TRTDiyanetCocuk.tr" tvg-logo="https://i.imgur.com/8PmXz9t.png" group-title="TR · TRT",TRT Diyanet Cocuk (1440p)
 https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRTDiyanetCocuk.tr" tvg-logo="https://i.imgur.com/8PmXz9t.png" group-title="TR · TRT",TRT Diyanet Cocuk (720p)
@@ -277,6 +271,8 @@ https://tv-trtdiyanetcocuk.medya.trt.com.tr/master_720.m3u8
 https://tv-e-okul01.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRTGenc.tr" tvg-logo="https://i.imgur.com/fCHQYWS.png" group-title="TR · TRT",TRT Genc (1440p)
 https://tv-trtgenc.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRTGenc.tr" tvg-logo="https://i.imgur.com/fCHQYWS.png" group-title="TR · TRT",TRT Genc (720p)
+https://tv-trtgenc.medya.trt.com.tr/master_720.m3u8
 #EXTINF:-1 tvg-id="TRTHaber.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/TRT_Haber_Eyl%C3%BCl_2020_Logo.svg/960px-TRT_Haber_Eyl%C3%BCl_2020_Logo.svg.png" group-title="TR · TRT",TRT Haber (1440p)
 https://tv-trthaber.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRTHaber.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/TRT_Haber_Eyl%C3%BCl_2020_Logo.svg/960px-TRT_Haber_Eyl%C3%BCl_2020_Logo.svg.png" group-title="TR · TRT",TRT Haber (720p)
@@ -380,7 +376,7 @@ https://cdn-kanalavrupa.yayin.com.tr/kanalavrupa/tracks-v2a1/mono.m3u8
 #EXTINF:-1 tvg-id="KanalD.tr" tvg-logo="https://i.imgur.com/9o1atM6.png" group-title="TR · Ulusal / Eglence",Kanal D (1080p)
 https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
 #EXTINF:-1 tvg-id="KanalDDrama.tr" tvg-logo="https://i.imgur.com/WIeZMKT.png" group-title="TR · Ulusal / Eglence",Kanal D Drama (1080p)
-http://190.93.224.42/KANAL-D-DRAMA/index.m3u8
+http://38.250.174.39:8199/play/a03r/index.m3u8
 #EXTINF:-1 tvg-id="KanalFirat.tr" tvg-logo="https://i.imgur.com/3o8Rokp.png" group-title="TR · Ulusal / Eglence",Kanal Firat (720p)
 https://live.artidijitalmedya.com/artidijital_kanalfirat/kanalfirat/playlist.m3u8
 #EXTINF:-1 tvg-id="KanalV.tr" tvg-logo="https://i.imgur.com/7RNjTno.png" group-title="TR · Ulusal / Eglence",Kanal V (720p)
@@ -416,11 +412,11 @@ https://patitv.radyotelekomtv.com:3958/live/patitvlive.m3u8
 #EXTINF:-1 tvg-id="PowerTV.tr" tvg-logo="https://i.imgur.com/XSL1gd7.png" group-title="TR · Ulusal / Eglence",Power TV (1080p)
 https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="PowerTV.tr" tvg-logo="https://i.imgur.com/XSL1gd7.png" group-title="TR · Ulusal / Eglence",Power TV (720p)
-https://livetv.powerapp.com.tr/powerTV/powerhd.smil/chunklist_b2496000_sltur.m3u8?nimblesessionid=1382952345
+https://livetv.powerapp.com.tr/powerTV/powerhd.smil/chunklist_b2496000_sltur.m3u8?nimblesessionid=1387642785
 #EXTINF:-1 tvg-id="PowerTurkTV.tr" tvg-logo="https://i.imgur.com/9OPoXQG.png" group-title="TR · Ulusal / Eglence",PowerTurk TV (1080p)
 https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="PowerTurkTV.tr" tvg-logo="https://i.imgur.com/9OPoXQG.png" group-title="TR · Ulusal / Eglence",PowerTurk TV (720p)
-https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/chunklist_b2496000_sltur.m3u8?nimblesessionid=1382952343
+https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/chunklist_b2496000_sltur.m3u8?nimblesessionid=1387642783
 #EXTINF:-1 tvg-id="SabanTV.tr" tvg-logo="https://www.sabantv.net/images/genel/logo_20260607_151024_1962.png" group-title="TR · Ulusal / Eglence",Saban TV (720p)
 #EXTVLCOPT:http-referrer=https://www.sabantv.net/
 https://radyotelekomtv.com/player/m3u8/f602c115ad39b05b388785cd07bb0027/f602c115ad39b05b388785cd07bb0027.m3u8
@@ -542,32 +538,18 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfneo/live.livx/playlist.m3u8
 https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
 #EXTINF:-1 tvg-id="arte.de" tvg-logo="https://i.imgur.com/ecXMjNl.png" group-title="DE · Doku",arte
 https://dash4.antik.sk/live/test_arte_avc_25p/playlist.m3u8
-#EXTINF:-1 tvg-id="BBCEarth.de" tvg-logo="" group-title="DE · Doku",BBC Earth
-https://jmp2.uk/plu-6a9a89f6ff94431f8bb895d4.m3u8
 #EXTINF:-1 tvg-id="Dokusat.de" tvg-logo="https://i.imgur.com/GadfTwF.png" group-title="DE · Doku",Dokusat (1080p)
 https://muc3.iptv-playoutcenter.de/dokusat/dokusat1/playlist.m3u8
 #EXTINF:-1 tvg-id="FarmlandTV.de" tvg-logo="" group-title="DE · Doku",Farmland TV
 https://jmp2.uk/plu-663a15d7cb3ea10008edac88.m3u8
 #EXTINF:-1 tvg-id="FlussMonster.de" tvg-logo="" group-title="DE · Doku",Fluss-Monster
 https://jmp2.uk/plu-62a0b2aff4cf470007e47e29.m3u8
-#EXTINF:-1 tvg-id="N24Doku.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/N24Doku.svg/960px-N24Doku.svg.png" group-title="DE · Doku",N24 Doku
-https://jmp2.uk/plu-60080e8a4bf36000076a81b1.m3u8
 #EXTINF:-1 tvg-id="phoenix.de" tvg-logo="https://i.imgur.com/T1532t9.png" group-title="DE · Doku",phoenix (720p)
 https://zdf-hls-19.akamaized.net/hls/live/2016502/de/high/master.m3u8
-#EXTINF:-1 tvg-id="PlutoTVAnimals.de" tvg-logo="https://i.imgur.com/N00seOn.png" group-title="DE · Doku",Pluto TV Animals
-https://jmp2.uk/plu-5d767ae7b456c8cf265ce922.m3u8
-#EXTINF:-1 tvg-id="PlutoTVExplore.de" tvg-logo="https://i.imgur.com/Fhrcxje.png" group-title="DE · Doku",Pluto TV Explore
-https://jmp2.uk/plu-5ad9b8551b95267e225e59c1.m3u8
-#EXTINF:-1 tvg-id="PlutoTVFood.de" tvg-logo="https://i.imgur.com/HTLo1GG.png" group-title="DE · Doku",Pluto TV Food
-https://jmp2.uk/plu-5dc280c9aa218c0009724b4b.m3u8
 #EXTINF:-1 tvg-id="PlutoTVHistory.de" tvg-logo="" group-title="DE · Doku",Pluto TV History
 https://jmp2.uk/plu-5d767b1c126c65d0a307355f.m3u8
-#EXTINF:-1 tvg-id="PlutoTVNature.de" tvg-logo="https://i.imgur.com/PtWUmss.png" group-title="DE · Doku",Pluto TV Nature
-https://jmp2.uk/plu-5be1c3f9851dd5632e2c91b2.m3u8
 #EXTINF:-1 tvg-id="PlutoTVScience.de" tvg-logo="" group-title="DE · Doku",Pluto TV Science
 https://jmp2.uk/plu-5d767b4889bca2ce7b73ef2e.m3u8
-#EXTINF:-1 tvg-id="PlutoTVSpace.de" tvg-logo="https://i.imgur.com/hQwS3ui.png" group-title="DE · Doku",Pluto TV Space
-https://jmp2.uk/plu-61409f8d6feb30000766b675.m3u8
 #EXTINF:-1 tvg-id="SpaceLive.de" tvg-logo="" group-title="DE · Doku",Space Live
 https://jmp2.uk/plu-69a554497ed3b3fff0b9ca80.m3u8
 #EXTINF:-1 tvg-id="SpiegelTV.de" tvg-logo="" group-title="DE · Doku",SPIEGEL TV
@@ -575,7 +557,7 @@ https://jmp2.uk/plu-6576c20fb3801200084786c9.m3u8
 #EXTINF:-1 tvg-id="TerraMaterWILD.de" tvg-logo="https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/terramaterwild_white.png" group-title="DE · Doku",Terra Mater WILD (1080p)
 https://53ff3982.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9UZXJyYU1hdGVyV2lsZF9ITFM/playlist.m3u8
 #EXTINF:-1 tvg-id="TerraMaterWILD.de" tvg-logo="https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/terramaterwild_white.png" group-title="DE · Doku",Terra Mater WILD (720p)
-https://53ff3982.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9UZXJyYU1hdGVyV2lsZF9ITFM/469b186b-9801-4ecd-8b7b-2d0e056f3c72/4.m3u8
+https://53ff3982.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9UZXJyYU1hdGVyV2lsZF9ITFM/ab9743f7-580a-4d41-920b-953b041ba69a/4.m3u8
 #EXTINF:-1 tvg-id="ZDFinfo.de" tvg-logo="https://i.imgur.com/vtq1IWp.png" group-title="DE · Doku",ZDFinfo (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfinfo/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="90210.de" tvg-logo="https://i.imgur.com/xqo5PxO.png" group-title="DE · Filme / Serien",90210
@@ -584,46 +566,18 @@ https://jmp2.uk/plu-65a67dd13af63d0008257f17.m3u8
 https://jmp2.uk/plu-622f6e1e2792150007e0b2ff.m3u8
 #EXTINF:-1 tvg-id="Awkward.de" tvg-logo="https://images.pluto.tv/channels/62bc1784120ba80007935aaa/colorLogoPNG.png" group-title="DE · Filme / Serien",Awkward
 https://jmp2.uk/plu-62bc1784120ba80007935aaa.m3u8
+#EXTINF:-1 tvg-id="AXNBlack.de" tvg-logo="https://i.imgur.com/Peo1QiZ.png" group-title="DE · Filme / Serien",AXN Black
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+http://46.244.99.71:8181/stream/35/index.m3u8
+#EXTINF:-1 tvg-id="AXNWhite.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/68/AXN_White_logo_%282015%29.svg" group-title="DE · Filme / Serien",AXN White
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+http://46.244.99.71:8181/stream/50/index.m3u8
 #EXTINF:-1 tvg-id="Becker.de" tvg-logo="https://images.pluto.tv/channels/630348a54c48ce00077eb6c7/colorLogoPNG.png" group-title="DE · Filme / Serien",Becker
 https://jmp2.uk/plu-630348a54c48ce00077eb6c7.m3u8
-#EXTINF:-1 tvg-id="CCPlutoTV.de" tvg-logo="https://i.imgur.com/MjC40At.png" group-title="DE · Filme / Serien",CC Pluto TV
-https://jmp2.uk/plu-5d4947590ba40f75dc29c26b.m3u8
 #EXTINF:-1 tvg-id="GrjngoWesternMovies.de" tvg-logo="https://i.imgur.com/wFqhK3p.png" group-title="DE · Filme / Serien",Grjngo Western Movies (720p)
 https://amogonetworx-grjngo-3-dk.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="McLeodsTochter.de" tvg-logo="https://images.pluto.tv/channels/66c6fcfc6838ee00085beb1a/colorLogoPNG.png" group-title="DE · Filme / Serien",McLeods Tochter
-https://jmp2.uk/plu-66c6fcfc6838ee00085beb1a.m3u8
-#EXTINF:-1 tvg-id="PlutoTVBritischeSerien.de" tvg-logo="https://images.pluto.tv/channels/677e5a3d7bffa6000808dbf2/colorLogoPNG.png" group-title="DE · Filme / Serien",Pluto TV Britische Serien
-https://jmp2.uk/plu-677e5a3d7bffa6000808dbf2.m3u8
-#EXTINF:-1 tvg-id="PlutoTVDeutscheComedy.de" tvg-logo="https://images.pluto.tv/channels/6672f49f61a39900089db68e/colorLogoPNG_1748857141516.png" group-title="DE · Filme / Serien",Pluto TV Deutsche Comedy
-https://jmp2.uk/plu-6672f49f61a39900089db68e.m3u8
-#EXTINF:-1 tvg-id="PlutoTVHaialarm.de" tvg-logo="https://images.pluto.tv/channels/69b015c5d29cc97de7da4af8/colorLogoPNG_1779802132594.png" group-title="DE · Filme / Serien",Pluto TV Haialarm
-https://jmp2.uk/plu-69b015c5d29cc97de7da4af8.m3u8
-#EXTINF:-1 tvg-id="PlutoTVKultComedies.de" tvg-logo="https://images.pluto.tv/channels/66337de656fc840008ff7a65/colorLogoPNG.png" group-title="DE · Filme / Serien",Pluto TV Kult Comedies
-https://jmp2.uk/plu-66337de656fc840008ff7a65.m3u8
-#EXTINF:-1 tvg-id="PlutoTVKultfilme.de" tvg-logo="https://i.imgur.com/RJhxl8t.png" group-title="DE · Filme / Serien",Pluto TV Kultfilme
-https://jmp2.uk/plu-5dde47b63585b500099f74ec.m3u8
-#EXTINF:-1 tvg-id="PlutoTVMovies.de" tvg-logo="https://i.imgur.com/XzAbXAn.png" group-title="DE · Filme / Serien",Pluto TV Movies
-https://jmp2.uk/plu-5c5c3b948002db3c3e0b262e.m3u8
-#EXTINF:-1 tvg-id="PlutoTVPolizeiserien.de" tvg-logo="https://images.pluto.tv/channels/64be64445dc166000899ce75/colorLogoPNG_1753350668041.png" group-title="DE · Filme / Serien",Pluto TV Polizeiserien
-https://jmp2.uk/plu-64be64445dc166000899ce75.m3u8
-#EXTINF:-1 tvg-id="PlutoTVSerie.de" tvg-logo="https://i.imgur.com/u3c80e8.png" group-title="DE · Filme / Serien",Pluto TV Serie
-https://jmp2.uk/plu-5dc190f7bfed110009d934c3.m3u8
-#EXTINF:-1 tvg-id="PlutoTVSitcoms.de" tvg-logo="https://i.imgur.com/YzrUL8P.png" group-title="DE · Filme / Serien",Pluto TV Sitcoms
-https://jmp2.uk/plu-5d767ab2b456c8cf265ce921.m3u8
-#EXTINF:-1 tvg-id="PlutoTVStarTrek.de" tvg-logo="https://images.pluto.tv/channels/6152ee71bf99590007893a11/colorLogoPNG.png" group-title="DE · Filme / Serien",Pluto TV Star Trek
-https://jmp2.uk/plu-6152ee71bf99590007893a11.m3u8
-#EXTINF:-1 tvg-id="PlutoTVWestern.de" tvg-logo="https://images.pluto.tv/channels/630dd3b2605f140007e002f5/colorLogoPNG_1732030684562.png" group-title="DE · Filme / Serien",Pluto TV Western
-https://jmp2.uk/plu-630dd3b2605f140007e002f5.m3u8
-#EXTINF:-1 tvg-id="PlutoTVWesternSerien.de" tvg-logo="https://images.pluto.tv/channels/682453215c646751955e1204/colorLogoPNG_1758265241676.png" group-title="DE · Filme / Serien",Pluto TV Western Serien
-https://jmp2.uk/plu-682453215c646751955e1204.m3u8
-#EXTINF:-1 tvg-id="SabrinaTotalverhext.de" tvg-logo="https://images.pluto.tv/channels/622f40c901d4b70007ad7609/colorLogoPNG.png" group-title="DE · Filme / Serien",Sabrina: Total verhext!
-https://jmp2.uk/plu-622f40c901d4b70007ad7609.m3u8
-#EXTINF:-1 tvg-id="TakeshisCastle.de" tvg-logo="https://i.imgur.com/KuK72kL.png" group-title="DE · Filme / Serien",Takeshi's Castle
-https://jmp2.uk/plu-6054a9f4bc8a5f000771504c.m3u8
 #EXTINF:-1 tvg-id="DieThundermans.de" tvg-logo="" group-title="DE · Kinder",Die Thundermans
 https://jmp2.uk/plu-6447df8cd3fdde0008f1f627.m3u8
-#EXTINF:-1 tvg-id="DrakeJosh.de" tvg-logo="https://images.pluto.tv/channels/65a67c494a10d800085cab06/colorLogoPNG.png" group-title="DE · Kinder",Drake & Josh
-https://jmp2.uk/plu-65a67c494a10d800085cab06.m3u8
 #EXTINF:-1 tvg-id="iCarly.de" tvg-logo="" group-title="DE · Kinder",iCarly
 https://jmp2.uk/plu-5e8b580a233dc90007f0cb9d.m3u8
 #EXTINF:-1 tvg-id="KiKA.de" tvg-logo="https://i.imgur.com/vZdNp5S.png" group-title="DE · Kinder",KiKA (1080p)
@@ -634,20 +588,14 @@ https://kikahls.akamaized.net/hls/live/2022690/livetvkika_ww/master.m3u8
 https://kika-live.ard-mcdn.de/kika/live/hls/de/master540p1600.m3u8
 #EXTINF:-1 tvg-id="Nickelodeon.de" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="DE · Kinder",Nickelodeon
 https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php
-#EXTINF:-1 tvg-id="NickelodeonClassics.de" tvg-logo="https://images.pluto.tv/channels/67f3eb800a1beb98767ca748/colorLogoPNG_1749200817646.png" group-title="DE · Kinder",Nickelodeon Classics (720p)
-https://jmp2.uk/plu-67f3eb800a1beb98767ca748.m3u8
 #EXTINF:-1 tvg-id="NickelodeonTeen.de" tvg-logo="" group-title="DE · Kinder",Nickelodeon Teen
 https://jmp2.uk/plu-5f0d668b872e4400073acc68.m3u8
 #EXTINF:-1 tvg-id="NickelodeonToons.de" tvg-logo="" group-title="DE · Kinder",Nickelodeon Toons
 https://jmp2.uk/plu-5ede448d3d50590007a4419e.m3u8
 #EXTINF:-1 tvg-id="ORFKids.at" tvg-logo="https://i.imgur.com/Zxuah2b.png" group-title="DE · Kinder",ORF Kids (720p)
 https://web12.mdn.ors.at/orf/web12/qxa/manifest.m3u8
-#EXTINF:-1 tvg-id="PlutoTVStarTrekAnimation.de" tvg-logo="https://images.pluto.tv/channels/69492467ae33e24d916e56cf/colorLogoPNG_1770896970638.png" group-title="DE · Kinder",Pluto TV Star Trek: Animation
-https://jmp2.uk/plu-69492467ae33e24d916e56cf.m3u8
 #EXTINF:-1 tvg-id="RiC.de" tvg-logo="https://i.imgur.com/4wMZ8Em.png" group-title="DE · Kinder",RiC (1080p)
 https://rictv.iptv-playoutcenter.de/rictv/rictv-web/playlist.m3u8
-#EXTINF:-1 tvg-id="SpongeBobSchwammkopf.de" tvg-logo="https://i.imgur.com/NIsgNvI.png" group-title="DE · Kinder",SpongeBob Schwammkopf (720p)
-https://jmp2.uk/plu-5d00e8adaab96b5635b2a005.m3u8
 #EXTINF:-1 tvg-id="TotallyTurtles.de" tvg-logo="" group-title="DE · Kinder",Totally Turtles
 https://jmp2.uk/plu-5d6792bd6be2998ad0ccce30.m3u8
 #EXTINF:-1 tvg-id="Zoey101.de" tvg-logo="" group-title="DE · Kinder",Zoey 101
@@ -660,8 +608,6 @@ https://bibeltv03.iptv-playoutcenter.de/bibeltv03/bibeltv03.stream_1/playlist.m3
 https://swrdasdingvr-hls.akamaized.net/hls/live/2018681/dasdingvr/master.m3u8
 #EXTINF:-1 tvg-id="DASDING908.de" tvg-logo="https://i.imgur.com/BmklHs8.png" group-title="DE · Musik",DASDING 90.8 (720p)
 https://swrdasdingvr-hls.akamaized.net/hls/live/2018681/dasdingvr/master-720p-3328.m3u8
-#EXTINF:-1 tvg-id="DeluxeLounge.de" tvg-logo="https://i.imgur.com/pgCA35z.png" group-title="DE · Musik",Deluxe Lounge (720p)
-https://jmp2.uk/stvp-CHAJ0500413A
 #EXTINF:-1 tvg-id="DeluxeMusic.de" tvg-logo="https://i.imgur.com/HimuPPb.png" group-title="DE · Musik",Deluxe Music (720p)
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
 #EXTINF:-1 tvg-id="DeluxeRap.de" tvg-logo="https://i.imgur.com/s3h67hx.png" group-title="DE · Musik",Deluxe Rap (1080p)
@@ -685,13 +631,13 @@ https://vmtv.iptv-playoutcenter.de/vmtv/vmtv1/playlist.m3u8
 #EXTINF:-1 tvg-id="ZweiMusicTelevision.de" tvg-logo="https://i.imgur.com/RbdpCNf.png" group-title="DE · Musik",Zwei Music Television
 https://zweiapp.b-cdn.net/1080p/index.m3u8
 #EXTINF:-1 tvg-id="EuronewsGerman.fr" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="DE · Nachrichten",Euronews German (720p)
-https://jmp2.uk/plu-6639d7d4b18d700008da5316.m3u8
+https://575b7833.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0RldXRzY2hfSExT/playlist.m3u8
 #EXTINF:-1 tvg-id="ntv.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/N-tv_logo-september2017.svg/960px-N-tv_logo-september2017.svg.png" group-title="DE · Nachrichten",n-tv
 https://dash4.antik.sk/live/test_ntv_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="Nachrichten360.de" tvg-logo="https://i.imgur.com/CwxYslK.png" group-title="DE · Nachrichten",Nachrichten 360 (1080p)
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01821-lovetvfast-nachrichten360-samsungde/playlist.m3u8
 #EXTINF:-1 tvg-id="Nachrichten360.de" tvg-logo="https://i.imgur.com/CwxYslK.png" group-title="DE · Nachrichten",Nachrichten 360 (720p)
-https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01821-lovetvfast-nachrichten360-samsungde/547dcc21-afc3-4ad9-aeab-c52709303c9e/3.m3u8
+https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01821-lovetvfast-nachrichten360-samsungde/2b292e07-ab59-4df6-b434-26e703a2c41e/3.m3u8
 #EXTINF:-1 tvg-id="Parlamentsfernsehen1.de" tvg-logo="https://i.imgur.com/mksEgwx.png" group-title="DE · Nachrichten",Parlamentsfernsehen 1 (1080p)
 https://cldf-hlsgw.r53.cdn.tv1.eu/1000153copo/hk1.m3u8
 #EXTINF:-1 tvg-id="Parlamentsfernsehen2.de" tvg-logo="https://i.imgur.com/mksEgwx.png" group-title="DE · Nachrichten",Parlamentsfernsehen 2 (1080p)
@@ -743,7 +689,7 @@ https://muenchentv.iptv-playoutcenter.de/muenchentv/muenchentv.stream_1/playlist
 #EXTINF:-1 tvg-id="NiederbayernTV.de" tvg-logo="https://i.imgur.com/9uaMgTk.png" group-title="DE · Regional",Niederbayern TV (1080p)
 https://stream03.welocal.stream/stream/sat-nby/ngrp:sat-nby.stream_all/index.m3u8
 #EXTINF:-1 tvg-id="NiederbayernTV.de" tvg-logo="https://i.imgur.com/9uaMgTk.png" group-title="DE · Regional",Niederbayern TV (480p)
-https://stream03.welocal.stream/stream/sat-nby/ngrp:sat-nby.stream_all/chunklist_w2058015595_b946000.m3u8
+https://stream03.welocal.stream/stream/sat-nby/ngrp:sat-nby.stream_all/chunklist_w1051915747_b946000.m3u8
 #EXTINF:-1 tvg-id="NiederbayernTVDeggendorfStraubing.de" tvg-logo="https://i.imgur.com/mAaIh3C.png" group-title="DE · Regional",Niederbayern TV Deggendorf & Straubing (1080p)
 https://stream03.welocal.stream/stream/fhd-nbydeggendorf_99148/ngrp:stream_all/index.m3u8
 #EXTINF:-1 tvg-id="NiederbayernTVDeggendorfStraubing.de" tvg-logo="https://i.imgur.com/mAaIh3C.png" group-title="DE · Regional",Niederbayern TV Deggendorf & Straubing (480p)
@@ -765,7 +711,7 @@ https://live.nordtv24.eu/live_ntv24_b08e4fc321864e90/index.m3u8
 #EXTINF:-1 tvg-id="NRWision.de" tvg-logo="https://i.imgur.com/RkF2Kmx.png" group-title="DE · Regional",NRWision (1080p)
 https://fms.nrwision.de/live/ngrp:livestreamHD.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="NRWision.de" tvg-logo="https://i.imgur.com/RkF2Kmx.png" group-title="DE · Regional",NRWision (720p)
-https://fms.nrwision.de/live/ngrp:livestreamHD.stream/chunklist_w2084138242_b3128000.m3u8
+https://fms.nrwision.de/live/ngrp:livestreamHD.stream/chunklist_w946276218_b3128000.m3u8
 #EXTINF:-1 tvg-id="OberpfalzTV.de" tvg-logo="https://i.imgur.com/ISI5KDd.png" group-title="DE · Regional",Oberpfalz TV (1080p)
 https://oberpfalztv.iptv-playoutcenter.de/oberpfalztv/oberpfalztv.stream_1/playlist.m3u8
 #EXTINF:-1 tvg-id="OKDessau.de" tvg-logo="https://i.imgur.com/nx4Wc8l.png" group-title="DE · Regional",OK Dessau (1080p)
@@ -835,7 +781,7 @@ https://tvoberfranken.iptv-playoutcenter.de/tvoberfranken/tvoberfranken.stream_1
 #EXTINF:-1 tvg-id="TV38SudostNiedersachen.de" tvg-logo="https://i.imgur.com/ob9JJPU.png" group-title="DE · Regional",TV38 Sudost-Niedersachen (1080p)
 https://h057.video-stream-hosting.de/tv38-live/_definst_/smil:livestream.smil/playlist.m3u8?ref=
 #EXTINF:-1 tvg-id="TV38SudostNiedersachen.de" tvg-logo="https://i.imgur.com/ob9JJPU.png" group-title="DE · Regional",TV38 Sudost-Niedersachen (480p)
-https://h057.video-stream-hosting.de/tv38-live/_definst_/smil:livestream.smil/chunklist_w1471316769_b1200000.m3u8?ref=
+https://h057.video-stream-hosting.de/tv38-live/_definst_/smil:livestream.smil/chunklist_w2004711302_b1200000.m3u8?ref=
 #EXTINF:-1 tvg-id="TVA.de" tvg-logo="https://i.imgur.com/Gg6d4Jb.png" group-title="DE · Regional",TVA (1080p)
 https://tvaktuellr.iptv-playoutcenter.de/tvaktuellr/tvaktuellr.stream_1/playlist.m3u8
 #EXTINF:-1 tvg-id="Unserding.de" tvg-logo="https://i.imgur.com/4j4MZTT.png" group-title="DE · Regional",Unserding (720p)
@@ -847,7 +793,7 @@ https://bibeltv02.iptv-playoutcenter.de/bibeltv02/bibeltv02.stream_1/playlist.m3
 #EXTINF:-1 tvg-id="EchtJetztTV.de" tvg-logo="https://i.ibb.co/ccNRGVj/download-10.png" group-title="DE · Religion",EchtJetzt TV (1080p)
 https://bibeltv03.iptv-playoutcenter.de/bibeltv03/bibeltv03.stream_all/playlist.m3u8
 #EXTINF:-1 tvg-id="EchtJetztTV.de" tvg-logo="https://i.ibb.co/ccNRGVj/download-10.png" group-title="DE · Religion",EchtJetzt TV (720p)
-https://bibeltv03.iptv-playoutcenter.de/bibeltv03/bibeltv03.stream_all/bibeltv03/bibeltv03.stream_2/chunks.m3u8?nimblesessionid=22337204
+https://bibeltv03.iptv-playoutcenter.de/bibeltv03/bibeltv03.stream_all/bibeltv03/bibeltv03.stream_2/chunks.m3u8?nimblesessionid=23880256
 #EXTINF:-1 tvg-id="EWTN.de" tvg-logo="https://i.imgur.com/NXeygNk.png" group-title="DE · Religion",EWTN (1080p)
 https://cdn3.wowza.com/1/ZUkxSDBrZHlMbjVn/ZkhNRFNZ/hls/live/playlist.m3u8
 #EXTINF:-1 tvg-id="EWTN.de" tvg-logo="https://i.imgur.com/NXeygNk.png" group-title="DE · Religion",EWTN (480p)
@@ -858,20 +804,14 @@ http://streamer1.streamhost.org:1935/salive/lctvde/playlist.m3u8
 https://bild-und-ton.stream/snj-de/snj-de.smil/.m3u8
 #EXTINF:-1 tvg-id="SophiaTV.de" tvg-logo="https://i.imgur.com/1hNgHbB.png" group-title="DE · Religion",Sophia TV (720p)
 https://bild-und-ton.stream/sophiatv-en/smil:sophia-tv-en.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="DAZNDartsxPlutoTV.de" tvg-logo="https://images.pluto.tv/channels/64b67f0424ade50008a3be17/colorLogoPNG.png" group-title="DE · Sport",DAZN Darts x Pluto TV
-https://jmp2.uk/plu-64b67f0424ade50008a3be17.m3u8
-#EXTINF:-1 tvg-id="DAZNHeldinnenxPlutoTV.de" tvg-logo="https://images.pluto.tv/channels/64afe50c5dc16600087f3227/colorLogoPNG.png" group-title="DE · Sport",DAZN Heldinnen x Pluto TV
-https://jmp2.uk/plu-64afe50c5dc16600087f3227.m3u8
 #EXTINF:-1 tvg-id="FIFAPlusDE.de" tvg-logo="" group-title="DE · Sport",FIFA+ (Deutsch)
 https://4397879b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWRlX0ZJRkFQbHVzR2VybWFuX0hMUw/playlist.m3u8
 #EXTINF:-1 tvg-id="MoreThanSportsTV.de" tvg-logo="https://i.imgur.com/SLrjImc.png" group-title="DE · Sport",More Than Sports TV (1080p)
 https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8
 #EXTINF:-1 tvg-id="MoreThanSportsTV.de" tvg-logo="https://i.imgur.com/SLrjImc.png" group-title="DE · Sport",More Than Sports TV (720p)
-https://mts1.iptv-playoutcenter.de/mts/mts-web/mts/mtsw2/chunks.m3u8?nimblesessionid=622276744
+https://mts1.iptv-playoutcenter.de/mts/mts-web/mts/mtsw2/chunks.m3u8?nimblesessionid=622978780
 #EXTINF:-1 tvg-id="PlutoTVMotor.de" tvg-logo="https://i.imgur.com/LSrfnpB.png" group-title="DE · Sport",Pluto TV Motor
 https://jmp2.uk/plu-6080345ebb49b90007ce0baf.m3u8
-#EXTINF:-1 tvg-id="PlutoTVSport.de" tvg-logo="https://i.imgur.com/y22ElOr.png" group-title="DE · Sport",Pluto TV Sport
-https://jmp2.uk/plu-608030eff4b6f70007e1684c.m3u8
 #EXTINF:-1 tvg-id="RedBullTV.de" tvg-logo="" group-title="DE · Sport",Red Bull TV
 https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
 #EXTINF:-1 tvg-id="Sport1.de" tvg-logo="https://i.imgur.com/Tsjt7v9.png" group-title="DE · Sport",Sport1 (540p)
@@ -879,7 +819,7 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/sport1/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="WorldofFreesports.de" tvg-logo="https://i.imgur.com/lta5Mog.png" group-title="DE · Sport",World of Freesports (1080p)
 https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-mainstreammediafreesportsintl-rakuten/CDN/master.m3u8
 #EXTINF:-1 tvg-id="WorldofFreesports.de" tvg-logo="https://i.imgur.com/lta5Mog.png" group-title="DE · Sport",World of Freesports (720p)
-https://rakutenaa-mainstreammediafreesportsintl-rakuten-t7dc0.amagi.tv/ts-eu-w1-n2/playlist/rakutenAA-mainstreammediafreesportsintl-rakuten/cb5438166570648984cb3f6ecef342a1f9601fde1d6988693eb5518975d10725dce2b48be65b9e3608dd4087351a6c535677bc46812b5d92ce1ece48240d5734c6cdd52e8be24b4daddd0c2d34b07c0e22a64c4a8d704c238bb95a3b843bb46b0c5cbd5a391861dbff4df9760691d55cd976348baf8c35247c5b099d400ce1f45abefbb408458d6bf0b84d4dc67927b7b86af105e776b2fe69fb20944b944ac4d6a5dfc373c6d7d536ea759a5e6b76030d5404e4f1b33098d5887d31dc5025430c5ce5a2e99e045cd4012bd49f8e487a9e5b534eab05f8f80438c5635bbc90c0048b04a2f347a3acf4fc4a483aa5c3545b36cad38d85e13c3fb167b4f7a78d3334b5ff1a6d5f922df92c2f2a9ff4cf54d5914ed6912c8ab3651878f4a70cdbbca293e3b5ba4f9e0ec3d3bbcd6e1500305242a555b09560de668c2af88e20205a4c56a4d50097d1970d661022ece77fda1709b6d28ff1bd5f69b008713ccf6fd65c0969c6563b25054c327895d5ef017a64b247f5387e71522a1b6fa18ca3/79/1280x720_3329040/index.m3u8
+https://rakutenaa-mainstreammediafreesportsintl-rakuten-t7dc0.amagi.tv/ts-eu-w1-n2/playlist/rakutenAA-mainstreammediafreesportsintl-rakuten/cb5138007a7761909bcc3878d7d326dd844c3bdd0b61cb3071aa448f0998411ccdb7e1b2b31fad3705cb0fdf63017d2602389c458b6c65a1c76ad91174204213cfcac9229d86170ab5c60c2c3ac0225c0ea35b0ad1275332eae81c099734fa2c5644a65a38147689ed5daa2053c586178b7c2e88b0dc606f7f47569c5e5bf8a95cf1abb7084cd96df0b31e2ac5156ddf53b904e63689e5b749a326d82fb541c98293cf8254d7c5b34b9365cc157995a6e0fbfa14bdc64fa2d2da4834996321451f2f86e9f3ac08540e2032df3d046fffe5dd33b7111602a5ccaf383805eb11876eb800a4e00183a5b2dc4346369ed531570aafffa986f7347ce828abe2a1f17a728cee4f3866c769ca2d223cd0ac994fc4e41a99b12f80f45d2b7180b0558b91b7b4eab2a643886a9f94a3d66e140e400c108950a7d53c89799d4ba9c81233550211fecd1b97d0ab335a056e88844cdb1a1fcbb9dad1a56651ac471455ef6cdc51663d9a628c1d5ed757235a6f8ddb691605210c747168b8b05b7554/166/1280x720_3329040/index.m3u8
 #EXTINF:-1 tvg-id="AnixePlus.de" tvg-logo="https://i.imgur.com/hvGJ2oa.png" group-title="DE · Unterhaltung",Anixe + (360p)
 https://ma.anixa.tv/clips/stream/anixesd/index.m3u8
 #EXTINF:-1 tvg-id="AnixeHDSerie.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Anixe_HD.svg/960px-Anixe_HD.svg.png" group-title="DE · Unterhaltung",Anixe HD Serie (360p)
@@ -888,6 +828,8 @@ https://ma.anixa.tv/clips/stream/anixehd/index.m3u8
 https://ma.anixa.tv/clips/stream/aristo/index.m3u8
 #EXTINF:-1 tvg-id="AuctionHunters.de" tvg-logo="https://i.imgur.com/4SPOVN7.png" group-title="DE · Unterhaltung",Auction Hunters
 https://jmp2.uk/plu-5ede45d077746000072be0fe.m3u8
+#EXTINF:-1 tvg-id="HGTV.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/HGTV_logo.svg/960px-HGTV_logo.svg.png" group-title="DE · Unterhaltung",HGTV
+http://46.244.99.71:8181/stream/18/index.m3u8
 #EXTINF:-1 tvg-id="kabeleins.de" tvg-logo="https://i.imgur.com/6pulSHZ.png" group-title="DE · Unterhaltung",kabel eins
 https://dash4.antik.sk/live/test_kabel_eins_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="Nitro.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Nitro_Logo.svg/960px-Nitro_Logo.svg.png" group-title="DE · Unterhaltung",Nitro
@@ -963,7 +905,7 @@ https://soul-5mincrafteng-rakuten.amagi.tv/playlist_ea5a09d7_41e57a77.m3u8
 #EXTINF:-1 tvg-id="BobRoss.us" tvg-logo="" group-title="Sanat / Arts",Bob Ross (1080p)
 https://wurlcineverse.global.transmit.live/hls/678863ef58870f59fceabf94/v1/cinedigm_entertainment_corp_thebobrosschannel_1/vizio_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="BobRoss.us" tvg-logo="" group-title="Sanat / Arts",Bob Ross (720p)
-https://wurlcineverse.global.transmit.live/us-east-1-b/manifest/678863ef58870f59fceabf94/94c3b9c4-2e35-4247-9c57-c6b6ed728f8b/v1/cinedigm_entertainment_corp_thebobrosschannel_1/vizio_us/latest/main/hls/video-avc1.640029-mp4a.40.2-3.m3u8?h=720&sessionStart=1798455596378&tlSession=XDVcMKjLdca_z-OsglWyqMEcfdTv7EqMvh7OpC4Crv8hR2snrxrfpQjWEVI0Fok_O5Wz8Pve-v77sZXUtwI7_L12KUGwETIOqT4l-R8wrTNnZEa75M72ud493z5K-7azrJtLaG4XpUvTvcMYkxEsrLsD7NFgoy3B2_r6wUgwD6QuRPDlVDld6F-C65S8AQl-pZfJvOKuB5eSxzEOC4ZhUXANw1hwBkzdL2mtyyFMjvoR2uGfz38KMVo9VR2qVa0khkgGBooW8YjCY46cxL7tAsz6pMpqBzt52DOwM_c3rn3V_0Tt47eJH8YOnHhrtzPfLvcF23_QIK_aPGi2s6QGzjMC9TBR-NU0aU7_W6aOa2tNi7AL8elcwP02-3ONmo94YNWAWvP5sSLv59opn8aODRD3BkBU5RYslyC3mJXJAOy2OWpxISvhRYnYmzgGHcgTyCjTc79RbvI2RCrNJTmuiBAZ_lI&tlSessionVer=2&uid=__USER_ID__&w=1280
+https://wurlcineverse.global.transmit.live/us-west-2-a/manifest/678863ef58870f59fceabf94/317adc5a-3da9-4f93-a68e-b4b6f9b121ca/v1/cinedigm_entertainment_corp_thebobrosschannel_1/vizio_us/latest/main/hls/video-avc1.640029-mp4a.40.2-3.m3u8?h=720&sessionStart=1798540636044&tlSession=-KmcsgL6M8gBsV0lvb0jLA9tD219oKUctBDHxtcAoxdO0A9XOI7uR-_M6czC55KnhN5ygMyLoV8mzic4CQvMNFEdcvATTlkSvMl8gmoHKcHv_BXTj-qZklEIHXm6uCU_6P61vJ8pIup6rVvdv66FynUpMe6lvPkPyQGKe5JWNHUQ-HrycFq6_oKUN1GCBtiY6kD3CtKKe3RM57GYcpBBzng_0Hp9X_Sq1nxKsTwtDHo47AM5WsIzGZtgHZEEqcEtFawmR-LvKSzGjXZ2kptmJ7C6YcRBUPWJ2AGT3x1NTM6XGm1PzOhjxC_r3YL3EMt7UBuEsGRDh_CljZuihNzOOE-3UFyV2dq0_szl4aQUqTGueg70mF36CWdKm56bVE9OR1igf0lldkiZ8Aub1vZp0PNRCd1Tr7_gi0JCYPcQLJ1RLPfVuHnw2cLBG8auJXgMiEVOjctwsRndSdj_6DTj109mH84&tlSessionVer=2&uid=__USER_ID__&w=1280
 #EXTINF:-1 tvg-id="ClassicArtsShowcase.us" tvg-logo="https://i.imgur.com/M6FFkc3.png" group-title="Sanat / Arts",Classic Arts Showcase
 https://classicarts.akamaized.net/hls/live/1024257/CAS/master.m3u8
 #EXTINF:-1 tvg-id="CraftsyTV.us" tvg-logo="" group-title="Sanat / Arts",Craftsy TV (1080p)
@@ -973,7 +915,7 @@ https://linear-492.frequency.stream/dist/stirr/492/hls/master/playlist_1280x720.
 #EXTINF:-1 tvg-id="DIYArt.us" tvg-logo="" group-title="Sanat / Arts",DIY Art (1080p)
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/2cafac16-f982-4563-9951-ccd6ab0c2c6b/manifest.m3u8
 #EXTINF:-1 tvg-id="DIYArt.us" tvg-logo="" group-title="Sanat / Arts",DIY Art (720p)
-https://streams2.sofast.tv/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/2cafac16-f982-4563-9951-ccd6ab0c2c6b/f7d7d514c829739f674878763465cc4c/1.m3u8
+https://streams2.sofast.tv/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/2cafac16-f982-4563-9951-ccd6ab0c2c6b/491ad3c794df1a3135b76b8dc9864a3d/1.m3u8
 #EXTINF:-1 tvg-id="PeacefulPiano.us" tvg-logo="" group-title="Sanat / Arts",Peaceful Piano (1080p)
 https://lotus.stingray.com/manifest/ose-807ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="PeacefulPiano.us" tvg-logo="" group-title="Sanat / Arts",Peaceful Piano (432p)
@@ -985,7 +927,7 @@ https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/f3b3b8
 #EXTINF:-1 tvg-id="QwestTVJazz.us" tvg-logo="" group-title="Sanat / Arts",Qwest TV Jazz (1080p)
 https://qwestjazz-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-qwestjazz-rakuten/CDN/master.m3u8
 #EXTINF:-1 tvg-id="QwestTVJazz.us" tvg-logo="" group-title="Sanat / Arts",Qwest TV Jazz (720p)
-https://rakutenaa-qwestjazz-rakuten-7enhv.amagi.tv/ts-eu-w1-n2/playlist/rakutenAA-qwestjazz-rakuten/cb5438166570648984cb3f6ecef342a1f9601fde1d6988693eb5518975d10725dce2b48be65b9e3608dd4087351a6c535677bc46812b5d92ce1ece48240d5734c6cdd52e8be24b4daddd0c2d34b07c0e22a64c4a8d704c238bb95a3b843bb46b0c5cbd5a391861dbff4df977539186098b76348baf8c35247c5b099d400ce2a35ebefdb054448a6df7e41c4f902d27b7b86af105e776b2fe69fb20944b944ac4d6a5dfc373c6d7d536ea759a5e6b76030d5404e4f1b33098d5887d31dc5025430c5ce5a2e99e045cd4012bd49f8e487a9e5b534eab05f8f80438c5635bbc90c0048b04a2f347a3acf4fc4a483aa5c3545b36cad38d85e13c3fb167b4f7a78d3334b5ff1a6d5f922df92c2f2a9ff4cf54d5914ed6912c8ab3651878f4a70cdbbca293e3b5ba4f9e0ec3d3bbcd6e1500305242a555b09560de668c2af88e20205a4c56a4d50097d1970d661022ece77fda1709b6d28ff1bd5f69b008713ccf6fd65c0969c6573d2fb4cd9856dec530408686a7befaedbbadc5dbeddf59ab92b8/131/1280x720_3329040/index.m3u8
+https://rakutenaa-qwestjazz-rakuten-7enhv.amagi.tv/ts-eu-w1-n2/playlist/rakutenAA-qwestjazz-rakuten/cb5138007a7761909bcc3878d7d326dd844c3bdd0b61cb3071aa448f0998411ccdb7e1b2b31fad3705cb0fdf63017d2602389c458b6c65a1c76ad91174204213cfcac9229d86170ab5c60c2c3ac0225c0ea35b0ad1275332eae81c099734fa2c5644a65a38147689ed0af8725696d3178b7c2e88b0dc606f7f470d975b5bf8a50babfee85b16df65a3e54f2ac5156ddf53b904e63689e5b749a326d82fb541c98293cf8254d7c5b34b9365cc157995a6e0fbfa14bdc64fa2d2da4834996321451f2f86e9f3ac08540e2032df3d046fffe5dd33b7111602a5ccaf383805eb11876eb800a4e00183a5b2dc4346369ed531570aafffa986f7347ce828abe2a1f17a728cee4f3866c769ca2d223cd0ac994fc4e41a99b12f80f45d2b7180b0558b91b7b4eab2a643886a9f94a3d66e140e400c108950a7d53c89799d4ba9c81233550211fecd1b97d0ab335a056e88844cdb1a1fcbb9dad1a56651ac471455ef6cdc51663d95618c1d59d757235a3e6c7f0902d8565e1047401ef97b7e6a/195/1280x720_3329040/index.m3u8
 #EXTINF:-1 tvg-id="StingrayClassica.us" tvg-logo="" group-title="Sanat / Arts",Stingray Classica (1080p)
 https://lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="StingrayClassica.us" tvg-logo="" group-title="Sanat / Arts",Stingray Classica (720p)
@@ -993,11 +935,11 @@ https://lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/ab200
 #EXTINF:-1 tvg-id="EurovisionSport.us" tvg-logo="" group-title="Sport (International)",Eurovision Sport (1080p)
 https://amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg26268-amg26268c34-amgplt0018/playlist.m3u8
 #EXTINF:-1 tvg-id="EurovisionSport.us" tvg-logo="" group-title="Sport (International)",Eurovision Sport (720p)
-https://amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg26268-amg26268c34-amgplt0018/d1205742-02ad-11f2-bf5c-0eccefb9f26f/29/1280x720_4564560/index.m3u8
+https://amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg26268-amg26268c34-amgplt0018/d0be1ca0-0373-11f2-b166-321ce7c84f33/72/1280x720_4564560/index.m3u8
 #EXTINF:-1 tvg-id="FIFAPlusEN.us" tvg-logo="" group-title="Sport (International)",FIFA+ (English) (1080p)
 https://95cedebd.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRklGQVBsdXNFbmdsaXNoX0hMUw/playlist.m3u8
 #EXTINF:-1 tvg-id="FIFAPlusEN.us" tvg-logo="" group-title="Sport (International)",FIFA+ (English) (720p)
-https://95cedebd.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRklGQVBsdXNFbmdsaXNoX0hMUw/28ce7524-0bc0-4337-ae80-2ce20f897019/3.m3u8
+https://95cedebd.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRklGQVBsdXNFbmdsaXNoX0hMUw/6e5277a4-fd28-45a8-8b22-dfe90b15e101/3.m3u8
 #EXTINF:-1 tvg-id="FuboSports.us" tvg-logo="" group-title="Sport (International)",Fubo Sports (1080p)
 https://dnf08l6u6uxnz.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-id="FuboSports.us" tvg-logo="" group-title="Sport (International)",Fubo Sports (720p)
@@ -1005,7 +947,7 @@ https://dnf08l6u6uxnz.cloudfront.net/5.m3u8
 #EXTINF:-1 tvg-id="MonsterJam.us" tvg-logo="https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork/0734ee9d-7417-4f53-a092-e29d6e8146ee-width200-quality90.jpeg" group-title="Sport (International)",Monster Jam (1080p)
 https://wurlspacemob.global.transmit.live/hls/6791101f0b2848c81efe74d7/v1/answermedia_monsterjam_1/vizio_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="MonsterJam.us" tvg-logo="https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork/0734ee9d-7417-4f53-a092-e29d6e8146ee-width200-quality90.jpeg" group-title="Sport (International)",Monster Jam (720p)
-https://wurlspacemob.global.transmit.live/us-east-1-b/manifest/6791101f0b2848c81efe74d7/bd43860e-4800-4e98-bc73-c927769e9499/v1/answermedia_monsterjam_1/vizio_us/latest/main/hls/video-avc1.640029-mp4a.40.2-3.m3u8?h=720&sessionStart=1798455596401&tlSession=KVcG9gpodjlIddYFFNoChIizk-BEJGoCQMZCy-RKNCCPHLvW4Bw-awLs6xsdGIisybxJoTMpFK5pbAWv65VD5qls7VecxKr7CefDJ7_sibf_1oMCtAn_ZTkerjKk2WLJZh_bDi9Rh6bG5RM_ouF7EBxE-pAWYbjRoK4FjkJD0jFd-ul8fsQ3raxOQ11K2O8LEvTpRlOeQcu_gnulKoGNnHIRxvwi4E-WJ5Y5t8zmClaaCdS8BOG0tkndfZR9zQGR_51qeCQ9m7qMaIY-C483WaNl8hc5kFGH2amGRHvtDWKsrLsDlIraRht8tAPpI398zrY-IIgj_26hMXX6Z5EQgdGYtf3Q4H75vjgP8FRl7PB18HGQO7jvsoz-8zsgj4BjYWNIs56oHBxpExNSFjtclRdXwC1sWAmBcjLOQoNTQzyO6jDcep0_fFlcDPTHsiL-U44qroHD3akgPls&tlSessionVer=2&uid=__USER_ID__&w=1280
+https://wurlspacemob.global.transmit.live/us-west-2-a/manifest/6791101f0b2848c81efe74d7/dab118d2-a6ff-444a-a53e-14bf49706d7f/v1/answermedia_monsterjam_1/vizio_us/latest/main/hls/video-avc1.640029-mp4a.40.2-3.m3u8?h=720&sessionStart=1798540636144&tlSession=Ha25XL6GT8R3QSsqgN16r0M4bnmtLIxhMPByDMsJ-447jpAS8CesIykrOGhC8zQw4ZzocqY-5dQ37WHVhXfQjig6ieyiwTJfjLOu_DvNDW245di4Nl5TixyZNTMKwwHrn9okLUDBNVIOnDWeJ9yieTP-R8r9CctjWhp1FayrTy78QM5uRttAo7svSoaKxU-mlpUeu0RHfLB-YzHvCcONCasa6xups6QNM867utmXykmp7ETSQyEQSMnDuoi_m0hL_XCLmVc5AlqVz4blytxZqqWpYwmxoqLJDiz3bbSfm832GuXJUe0g0UNwlKTcK0xiwChWp3pyiybmmMXlR7OKOqfK-5q70T7j2mbO6AglpSjqjgYzXcie0B3OzWVgMUCoBmi-Poy4iTVlG7PeL6pOOWbvBoJy5tMsWbtYxDUY1nTjl9pqQ4nasRghpAjp6cB-vRUnlyfaxTCEd9s&tlSessionVer=2&uid=__USER_ID__&w=1280
 #EXTINF:-1 tvg-id="NHL.us" tvg-logo="" group-title="Sport (International)",NHL Channel (1080p)
 https://nhl-firetv.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="NHL.us" tvg-logo="" group-title="Sport (International)",NHL Channel (720p)
@@ -1023,4 +965,4 @@ https://rally-tv-live.akamaized.net/hls/live/2117704/RallyTV-Pri/master.m3u8
 #EXTINF:-1 tvg-id="Stadium.us" tvg-logo="https://i.imgur.com/SnZOiER.png" group-title="Sport (International)",Stadium (1080p)
 https://wurl120sports.global.transmit.live/hls/6865b0ce3b41686108809e5a/v1/stadium_gracenote/vizio_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="Stadium.us" tvg-logo="https://i.imgur.com/SnZOiER.png" group-title="Sport (International)",Stadium (720p)
-https://wurl120sports.global.transmit.live/us-east-1-b/manifest/6865b0ce3b41686108809e5a/e736d7c3-2615-4dc5-b146-6b3dc3c8e6ba/v1/stadium_gracenote/vizio_us/latest/main/hls/video-avc1.64001F-mp4a.40.2-4.m3u8?h=720&sessionStart=1798455596520&tlSession=f5hCZAhmaKtd3fWdVfHpB77rKy9ykojUvvCC8kgzKPDQGYb3_Hp7olcHsVIjtCVYmyGh43SRII1aM4JcNnKvbF0hO2N1a8pFBcadCRP179eMk-lW9ULZdulWrGg1FPbNAWnErLS1z-TjSBMV8QpPU0JJD3R1sZSmg9K0Jrdx-XtITdp8A8jgK6PBwu4NaQfGZJvE7MLctKjtMchEkEhBcpIlG6h9NI5ekXgKIGdt7sVql0GNggJnwh73XG-Qkl-D7Nl_Ql9aNmhs24NK2_zeIiccpxIfYOAlb3_uY9Rf36ErdzA4b5SzDQe71ErmuKjHLl2eVCCHipf4bB8J965zvIVM2av07Y1tG792s1hFxwAmaLjJ6-WPM1kb5pCGNbi4PKbUKy2QJinjOEtHZ2gVscChXR7Kb8G5-O3xbyu0HZu2DXwBEZVK9qwFaaEoyCAnPPDEMASLFcz7-USaBqznJfAp9FWnXzrwE5jXz8mvY0tUMXvYmk9vEviAo14CuUtOJebzwzbJX6A48J32j15O6WU697yhbLBTHjMt2owdUn_rlgtYQ393loT9zKqWPmsv_pLBiHnUkfKB4zJvLcQ5AFBhH-ZXslbgaYmVl_6jxLnsu6qHc59jhCl7jpAz8lxe_mlWhGf9WQ&tlSessionVer=2&uid=__USER_ID__&w=1280
+https://wurl120sports.global.transmit.live/us-west-2-a/manifest/6865b0ce3b41686108809e5a/76eae3a3-a58a-411f-b376-4850bef763b6/v1/stadium_gracenote/vizio_us/latest/main/hls/video-avc1.64001F-mp4a.40.2-4.m3u8?h=720&sessionStart=1798540636230&tlSession=f7Uta9KP3CMJzsUsjGdfSColTqMUUrXdpMYGmuhCpwHqdoZKxKs_sFcd7DY1aVgoLugoPmdO0uNTjjC77h20De-G-1V8z_5BOZWlctKCBDQvURZSDZ_775PSH3SoTW37zZ05mQFwy3i3ZnlA1KTobsmz_OGGSorF_NJfE3jp67hRpwQYRAoFTb5HIARyc_QP5lassdTFQkvW-e7_tN31EZqr00ysmiq_eyOn7QKS7ZhYPyA3QD2eWx1YIDIQDpzA9Wh8RLG7cvvFS2JjumdtwP-vsMz8Igol5PNYvwTe1cV7nuSpLIjACY5Tm0qFYngAFKqGBh1Fbq8RPk-PWxDFxfXgwrBXd0P9nmcjVYqEdt0yixJ-59snZ3Uhoj3_Wif5VbCc9_gQbHH3W0NmBZPsLt1rlloEuZWNQ3LB2iEMBsyFLVgdvsU01a3wEmIt_WVfRllGwCrp4FbmeQ0uJybdoFUGXYYsXoGI3rPk2QevEEyVUWXU-RKf-joDx3NwtrqZJTCebxHT_nSL3jOoahwXtUF-nn6plV2NmoKbN5KC29ngbiT3QnRrfJeyUgdrn65fzuaQaGAatyvfmkVu7_2EnY4mNBhLQf3WYZOGO01k5xQi7_zKfZa8NQ4HN6EjN-QXnlB_owPFKw&tlSessionVer=2&uid=__USER_ID__&w=1280
